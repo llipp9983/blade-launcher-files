@@ -1,0 +1,12 @@
+{
+  "id": "blade",
+  "name": "블 레이드",
+  "description": "겁쟁이들의 쉼터",
+  "version": "1.0.0",
+  "address": "hellparty.mcv.kr",
+  "minecraftVersion": "1.21.11",
+  "loader": "0.20.1",
+  "mainServer": true,
+  "autoconnect": true,
+  "javaOptions": { "supported": ">=25", "suggestedMajor": 25 }
+}

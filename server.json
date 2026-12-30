@@ -1,8 +1,8 @@
 {
   "id": "blade",
   "name": "블 레이드",
-  "description": "겁쟁이들의 쉼터",
-  "version": "1.0.0",
+  "description": "물품 탈취",
+  "version": "1.0.1",
   "address": "hellparty.mcv.kr",
   "minecraftVersion": "1.21.11",
   "loader": "0.20.1",

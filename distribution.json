@@ -5,8 +5,8 @@
     {
       "id": "blade",
       "name": "블 레이드",
-      "description": "겁쟁이들의 쉼터",
-      "version": "1.0.0",
+      "description": "물품 탈취",
+      "version": "1.0.1",
       "address": "hellparty.mcv.kr",
       "minecraftVersion": "1.21.11",
       "mainServer": true,
@@ -121,6 +121,20 @@
             "size": 84821614,
             "MD5": "74e1d8065ebe800761812329cf1398ef",
             "url": "https://github.com/llipp9983/blade-launcher-files/releases/download/mods-v1/AmbientSounds_FABRIC_v6.3.5_mc1.21.11.jar"
+          }
+        },
+        {
+          "id": "blade.mods:BladeDefaults-1.2.0:mods-v1@jar",
+          "name": "BladeDefaults-1.2.0",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 9499,
+            "MD5": "68aef796fb9e378ece38844044935648",
+            "url": "https://github.com/llipp9983/blade-launcher-files/releases/download/mods-v1/BladeDefaults-1.2.0.jar"
           }
         },
         {
@@ -485,20 +499,6 @@
             "size": 2433111,
             "MD5": "dfb1797a0b057f52f325e9bdf822af86",
             "url": "https://github.com/llipp9983/blade-launcher-files/releases/download/mods-v1/LumeniaChat-1.4.7.jar"
-          }
-        },
-        {
-          "id": "blade.mods:LumeniaDefaults-1.2.0:mods-v1@jar",
-          "name": "LumeniaDefaults-1.2.0",
-          "type": "FabricMod",
-          "required": {
-            "value": true,
-            "def": true
-          },
-          "artifact": {
-            "size": 9456,
-            "MD5": "34c60cab2607308eb1fa6e44089a812e",
-            "url": "https://github.com/llipp9983/blade-launcher-files/releases/download/mods-v1/LumeniaDefaults-1.2.0.jar"
           }
         },
         {
